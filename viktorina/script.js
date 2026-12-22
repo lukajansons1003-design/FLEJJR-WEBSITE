@@ -33,7 +33,7 @@ document.addEventListener("keydown", (event) => {
 	}
 	
 	if (event.key === "-") {
-        cur -= 1;
+        cur += -1;
 		document.querySelector(".question").textContent = questions[cur].text;
 		document.querySelector(".1").textContent = "1";
 		document.querySelector(".2").textContent = "2";
