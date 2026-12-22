@@ -12,7 +12,7 @@ async function loadData() {
         const json = await response.json();
 
         questions = json.questions;
-
+		console.log(document.querySelector(".question"));
         showQuestion();
     } catch (error) {
         console.error(error);
