@@ -70,25 +70,16 @@ function createBranch() {
   status.textContent = "TIMELINE DEVIATION DETECTED";
 }
 
-// Quadratic Bezier curve
 function getPoint(b, t) {
-  const controlX = b.x + b.width / 2;
-  const controlY = b.y + b.direction * b.height * 2;
+  const x = b.width * t;
 
-  const endX = b.x + b.width;
-  const endY = b.y;
+  // y = ax², normalized to the desired height
+  const y = b.height * t * t;
 
-  const px =
-    Math.pow(1 - t, 2) * b.x +
-    2 * (1 - t) * t * controlX +
-    Math.pow(t, 2) * endX;
-
-  const py =
-    Math.pow(1 - t, 2) * b.y +
-    2 * (1 - t) * t * controlY +
-    Math.pow(t, 2) * endY;
-
-  return { x: px, y: py };
+  return {
+    x: b.x + x,
+    y: b.y + b.direction * y
+  };
 }
 
 // Draw a partial branch
