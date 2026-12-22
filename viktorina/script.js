@@ -17,7 +17,7 @@ document.addEventListener("keydown", (event) => {
 	if (["1", "2", "3", "4", "5", "6"].includes(event.key)) {
 		let num = event.key;
 	
-		document.querySelector(".answer-" + num).textContent =
+		document.querySelector("." + num).textContent =
 			questions[cur][num];
 	}
 
