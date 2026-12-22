@@ -1,42 +1,63 @@
+
 let questions = [];
 let cur = 0;
 
 async function loadData() {
     try {
         const response = await fetch("./data.json");
-
-        if (!response.ok) {
-            throw new Error("Could not load data.json");
-        }
-
         const json = await response.json();
 
         questions = json.questions;
-		console.log(document.querySelector(".question"));
+
+        console.log("Questions loaded:", questions);
+
         showQuestion();
+
     } catch (error) {
-        console.error(error);
-        document.querySelector(".question").textContent =
-            "Error loading questions!";
+        console.error("Loading error:", error);
     }
 }
 
 function showQuestion() {
-    if (questions.length === 0) return;
+    const questionElement = document.querySelector(".question");
 
-    document.querySelector(".question").textContent =
-        questions[cur].text;
+    console.log("Question element:", questionElement);
+
+    if (!questionElement) {
+        console.error("Cannot find .question in HTML!");
+        return;
+    }
+
+    if (!questions[cur]) {
+        console.error("Question does not exist:", cur);
+        return;
+    }
+
+    questionElement.textContent = questions[cur].text;
 
     for (let i = 1; i <= 6; i++) {
-        document.querySelector(".answer-" + i).textContent = i;
+        const element = document.querySelector(".answer-" + i);
+
+        if (!element) {
+            console.error("Cannot find .answer-" + i);
+            continue;
+        }
+
+        element.textContent = i;
     }
 }
 
 function revealAnswer(num) {
-    if (questions.length === 0) return;
+    if (!questions[cur]) return;
 
-    document.querySelector(".answer-" + num).textContent =
-        questions[cur][num];
+    const element = document.querySelector(".answer-" + num);
+
+    if (!element) {
+        console.error("Cannot find answer-" + num);
+        return;
+    }
+
+    element.textContent = questions[cur][num];
 }
 
 document.addEventListener("keydown", (event) => {
