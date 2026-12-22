@@ -16,7 +16,7 @@ loadData();
 document.addEventListener("keydown", (event) => {
 	if (["1", "2", "3", "4", "5", "6"].includes(event.key)) {
 		let num = event.key;
-	
+		console.log("Pressed:", event.key);
 		document.querySelector("." + num).textContent =
 			questions[cur][num];
 	}
