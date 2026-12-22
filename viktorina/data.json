@@ -1,10 +1,10 @@
 {
 	"questions":
 	[
-		{"text":"question 1",
-		"1":"a", "2":"b",
-		"3":"c", "4":"d",
-		"5":"e", "6":"f"},
+		{"text":"Kādu dzērienu dzer no rīta?",
+		"1":"Kafija", "2":"Ūdens",
+		"3":"Apelsīnu sula", "4":"Tēja",
+		"5":"Ābolu sula", "6":"Kola"},
 		{"text":"question 2",
 		"1":"a", "2":"b",
 		"3":"c", "4":"d",
