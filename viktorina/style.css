@@ -4,4 +4,42 @@ body
 	background-repeat: no-repeat;
 	background-position: center center;
 	background-size: cover;
+    display: flex;
+    font-family: Arial, sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+
+table
+{
+    width: 90vw;
+    height: 85vh;
+    border-collapse: separate;
+    border-spacing: 12px;
+    table-layout: fixed;
+    text-align: center;
+}
+
+th 
+{
+	height: 25%;
+    background-color: #ffdf87;
+    color: #101b50;
+    border: 4px solid white;
+    border-radius: 12px;
+    font-size: clamp(24px, 3vw, 42px);
+    padding: 20px;
+}
+
+td 
+{
+    width: 50%;
+    height: 20%;
+    background-color: #174a9c;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    border: 4px solid white;
+    border-radius: 12px;
 }
