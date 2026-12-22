@@ -1,4 +1,3 @@
-
 const canvas = document.getElementById("timeline");
 const ctx = canvas.getContext("2d");
 const status = document.getElementById("status");
