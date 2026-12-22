@@ -1,45 +1,63 @@
 let questions = [];
-
-let cur = 0
+let cur = 0;
 
 async function loadData() {
-    let data = await fetch("data.json");
-    let json = await data.json();
+    try {
+        const response = await fetch("./data.json");
 
-    questions = json.questions;
-	
-	document.querySelector(".question").textContent = questions[cur].text
+        if (!response.ok) {
+            throw new Error("Could not load data.json");
+        }
+
+        const json = await response.json();
+
+        questions = json.questions;
+
+        showQuestion();
+    } catch (error) {
+        console.error(error);
+        document.querySelector(".question").textContent =
+            "Error loading questions!";
+    }
 }
 
-loadData();
+function showQuestion() {
+    if (questions.length === 0) return;
+
+    document.querySelector(".question").textContent =
+        questions[cur].text;
+
+    for (let i = 1; i <= 6; i++) {
+        document.querySelector(".answer-" + i).textContent = i;
+    }
+}
+
+function revealAnswer(num) {
+    if (questions.length === 0) return;
+
+    document.querySelector(".answer-" + num).textContent =
+        questions[cur][num];
+}
 
 document.addEventListener("keydown", (event) => {
-	if (["1", "2", "3", "4", "5", "6"].includes(event.key)) {
-		let num = event.key;
-		console.log("Pressed:", event.key);
-		document.querySelector("." + num).textContent =
-			questions[cur][num];
-	}
 
-    if (event.key === "=") {
-        cur += 1;
-		document.querySelector(".question").textContent = questions[cur].text;
-		document.querySelector(".1").textContent = "1";
-		document.querySelector(".2").textContent = "2";
-		document.querySelector(".3").textContent = "3";
-		document.querySelector(".4").textContent = "4";
-		document.querySelector(".5").textContent = "5";
-		document.querySelector(".6").textContent = "6";
-	}
-	
-	if (event.key === "-") {
-        cur += -1;
-		document.querySelector(".question").textContent = questions[cur].text;
-		document.querySelector(".1").textContent = "1";
-		document.querySelector(".2").textContent = "2";
-		document.querySelector(".3").textContent = "3";
-		document.querySelector(".4").textContent = "4";
-		document.querySelector(".5").textContent = "5";
-		document.querySelector(".6").textContent = "6";
-	}
+    if (["1", "2", "3", "4", "5", "6"].includes(event.key)) {
+        revealAnswer(event.key);
+    }
+
+    if (event.key === "+" || event.key === "=") {
+        if (cur < questions.length - 1) {
+            cur++;
+            showQuestion();
+        }
+    }
+
+    if (event.key === "-") {
+        if (cur > 0) {
+            cur--;
+            showQuestion();
+        }
+    }
 });
+
+loadData();
