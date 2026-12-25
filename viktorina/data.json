@@ -1,25 +1,318 @@
+
 {
-	"questions":
-	[
-		{"text":"Kādu dzērienu dzer no rīta?",
-		"1":"Kafija", "2":"Ūdens",
-		"3":"Apelsīnu sula", "4":"Tēja",
-		"5":"Ābolu sula", "6":"Kola"},
-		{"text":"question 2",
-		"1":"a", "2":"b",
-		"3":"c", "4":"d",
-		"5":"e", "6":"f"},
-		{"text":"question 3",
-		"1":"a", "2":"b",
-		"3":"c", "4":"d",
-		"5":"e", "6":"f"},
-		{"text":"question 4",
-		"1":"a", "2":"b",
-		"3":"c", "4":"d",
-		"5":"e", "6":"f"},
-		{"text":"question 5",
-		"1":"a", "2":"b",
-		"3":"c", "4":"d",
-		"5":"e", "6":"f"}
-	]
+  "questions": [
+    {
+      "text": "Kādu našķi cilvēki izvēlas, skatoties filmu?",
+      "1": "Popkorns",
+      "2": "Čipsi",
+      "3": "Olīvas",
+      "4": "Siers",
+      "5": "Pepsi Max",
+      "6": "Coca-Cola"
+    },
+    {
+      "text": "Kādu vēsturisku personību cilvēki gribētu satikt?",
+      "1": "Pablo Pikaso",
+      "2": "Aspazija",
+      "3": "Virdžīnija Vulfa",
+      "4": "Platons",
+      "5": "Leonardo da Vinči",
+      "6": "Napoleons"
+    },
+    {
+      "text": "Kādu telefona aplikāciju cilvēki izmanto visbiežāk?",
+      "1": "WhatsApp",
+      "2": "Instagram",
+      "3": "TikTok",
+      "4": "Google Calendar",
+      "5": "YouTube",
+      "6": "Delfi"
+    },
+    {
+      "text": "Kādu dāvanu cilvēki noteikti negribētu saņemt?",
+      "1": "Dzīvnieku (govi, jūrascūciņu, kaķi)",
+      "2": "Nažus / steika nažu komplektu",
+      "3": "Garlaicīgu vai sliktu dāvanu",
+      "4": "Zagtu mantu",
+      "5": "Lidojumu ar deltaplānu",
+      "6": "Plastmasas rūķīti"
+    },
+    {
+      "text": "Ko cilvēki dara, kad nevar aizmigt?",
+      "1": "Lasa / lasa e-pastus",
+      "2": "Skaita vai nodarbina prātu ar dažādām domām",
+      "3": "Klausās audio (white noise, podkāstus)",
+      "4": "Dzer miega zāles / tabletes",
+      "5": "Skatās video",
+      "6": "Aizver acis un cenšas iemigt"
+    },
+    {
+      "text": "Kuru slavenību cilvēki gribētu satikt liftā?",
+      "1": "Deivids Bovijs",
+      "2": "Billie Eilish",
+      "3": "Kristofs Valcs",
+      "4": "Braiens Īno",
+      "5": "Džeimss Turels",
+      "6": "Roberts Daunijs juniors"
+    },
+    {
+      "text": "Kādu dzērienu cilvēki dzer no rīta?",
+      "1": "Kafija",
+      "2": "Ūdens",
+      "3": "Tēja",
+      "4": "Apelsīnu sula",
+      "5": "Citronūdens"
+    },
+    {
+      "text": "Kādu ēdienu cilvēki izvēlētos ēst visu atlikušo dzīvi?",
+      "1": "Burgeri / siera burgeri",
+      "2": "Salāti",
+      "3": "Karijs",
+      "4": "Putra",
+      "5": "Kebabs",
+      "6": "Steiks"
+    },
+    {
+      "text": "Kādu seriālu cilvēki varētu noskatīties vienā nedēļas nogalē?",
+      "1": "Dauntonas abatija",
+      "2": "Severance",
+      "3": "Wednesday",
+      "4": "Hacks",
+      "5": "Lupin",
+      "6": "Nāve paradīzē"
+    },
+    {
+      "text": "Kāds būtu cilvēku pirmais pirkums, ja viņi laimētu miljonu?",
+      "1": "Zirgs",
+      "2": "Ceļojums",
+      "3": "Suns",
+      "4": "Ēdiens",
+      "5": "Dārgas smaržas",
+      "6": "Dāvanas bērniem"
+    },
+    {
+      "text": "Kādu ēdienu bērni bieži atsakās ēst?",
+      "1": "Brokoļi",
+      "2": "Zupas",
+      "3": "Jūras veltes / gliemji",
+      "4": "Zivis",
+      "5": "Dārzeņi",
+      "6": "Salāti"
+    },
+    {
+      "text": "Ko cilvēki ņemtu līdzi uz vientuļu salu?",
+      "1": "Nazis",
+      "2": "Grāmata",
+      "3": "Sērkociņus",
+      "4": "Kuģi",
+      "5": "Draugu",
+      "6": "Telefonu"
+    },
+    {
+      "text": "Kāds ir cilvēku populārākais attaisnojums, lai kaut kur neietu?",
+      "1": "Nogurums",
+      "2": "Galvassāpes",
+      "3": "Negribas / negribu",
+      "4": "Jābūt kaut kur citur",
+      "5": "Nav laika",
+      "6": "Nav, kas pieskata bērnus"
+    },
+    {
+      "text": "Kādu filmu cilvēki skatītos vēl un vēl?",
+      "1": "Love Actually",
+      "2": "Mūzikas skaņas",
+      "3": "Neaizskaramie / Intouchables",
+      "4": "Teda filmas",
+      "5": "Nārnija",
+      "6": "Hobits"
+    },
+    {
+      "text": "Kuru mūzikas žanru cilvēkiem patīk visvairāk?",
+      "1": "Klasiskā / simfoniskā mūzika",
+      "2": "Roks",
+      "3": "Hiphops",
+      "4": "Popmūzika",
+      "5": "Folkmūzika",
+      "6": "Minimālisms"
+    },
+    {
+      "text": "Kādu vārdu cilvēki noteikti negribētu dzirdēt pie zobārsta?",
+      "1": "Negatīvi izsaucieni (Ups!, Fuj!, Uj!, Ak vai!, Ew!)",
+      "2": "Jārauj! / Jāizrauj!",
+      "3": "Maksā!",
+      "4": "Breketes",
+      "5": "Ai, vēl vienu caurumu atradām",
+      "6": "Rūpīgāk jātīra"
+    },
+    {
+      "text": "Kādu Ziemassvētku filmu cilvēki skatās katru gadu?",
+      "1": "Love Actually",
+      "2": "Neskatos Ziemassvētku filmas",
+      "3": "Viens pats mājās / Home Alone",
+      "4": "Grinčs",
+      "5": "It's a Wonderful Life",
+      "6": "Nevienu"
+    },
+    {
+      "text": "Kādu ēdienu cilvēki nekad negribētu ēst?",
+      "1": "Smirdīgo zivi",
+      "2": "Kukaiņus",
+      "3": "Tārpus",
+      "4": "Vecu",
+      "5": "Jūras veltes"
+    },
+    {
+      "text": "Kurā vēsturiskajā laikmetā cilvēki gribētu nodzīvot vienu dienu?",
+      "1": "Viduslaiki",
+      "2": "Senā Ēģipte",
+      "3": "Senā Grieķija",
+      "4": "gadsimta 30. gadi",
+      "5": "Apgaismības laikmets",
+      "6": "Renesanse"
+    },
+    {
+      "text": "Kāpēc cilvēki parasti kaut ko kavē?",
+      "1": "Ilgi taisās / nevar izlemt, ko vilkt",
+      "2": "Aizguļas / pārāk vēlu pamostas",
+      "3": "Aizraujas ar kaut ko citu",
+      "4": "Pārāk ilgi staigā ar suņiem",
+      "5": "Ieplāno vairāk, nekā iespējams paspēt",
+      "6": "Kaut kas aizkavē iepriekš"
+    },
+    {
+      "text": "Kādu seriālu cilvēki ir noskatījušies visātrāk?",
+      "1": "Nevienu",
+      "2": "Padomju džinsi",
+      "3": "Adults",
+      "4": "Black Books",
+      "5": "Lielas un mazas radības",
+      "6": "Rick and Morty"
+    },
+    {
+      "text": "Kādu supervaroni cilvēki nosauc visbiežāk?",
+      "1": "Betmens",
+      "2": "Zirnekļcilvēks",
+      "3": "Supermens",
+      "4": "Doktors Dūms",
+      "5": "Džeimss Bonds",
+      "6": "Dzelzs vīrs / Iron Man"
+    },
+    {
+      "text": "Ko cilvēki dara uzreiz pēc pamošanās?",
+      "1": "Skatos telefonā",
+      "2": "Turpinu gulēt",
+      "3": "Pavārtos gultā",
+      "4": "Dzeru kafiju",
+      "5": "Pavingroju",
+      "6": "Domāju, kas notiek"
+    },
+    {
+      "text": "Kādu seriālu cilvēki varētu noskatīties vienā nedēļas nogalē?",
+      "1": "Dauntonas abatija",
+      "2": "Severance",
+      "3": "Wednesday",
+      "4": "Hacks",
+      "5": "Lupin",
+      "6": "Nāve paradīzē"
+    },
+    {
+      "text": "Uz kuru valsti cilvēki visvairāk gribētu aizceļot?",
+      "1": "Portugāle",
+      "2": "Japāna",
+      "3": "Spānija",
+      "4": "Kostarika",
+      "5": "Islande",
+      "6": "Peru"
+    },
+    {
+      "text": "Kādu dāvanu cilvēki uzdāvinātu cilvēkam, kuram jau viss ir?",
+      "1": "Grāmatu",
+      "2": "Paštaisītu dāvanu",
+      "3": "Kartīti / kartiņu",
+      "4": "Ceļojumu apkārt pasaulei",
+      "5": "Bībeli",
+      "6": "Konfektes / kaut ko garšīgu"
+    },
+    {
+      "text": "Kādu filmu žanru cilvēki nosauc visbiežāk?",
+      "1": "Drāma / melodrāma",
+      "2": "Šausmu filmas",
+      "3": "Komēdija",
+      "4": "Asa sižeta filmas",
+      "5": "Dokumentālās filmas",
+      "6": "Piedzīvojumu filmas"
+    },
+    {
+      "text": "Ko cilvēki dara, kad viņiem ir garlaicīgi?",
+      "1": "Skatos telefonu",
+      "2": "Zīmēju",
+      "3": "Lasu",
+      "4": "Skatos seriālu",
+      "5": "Guļu",
+      "6": "Pētu detaļas"
+    },
+    {
+      "text": "Kādu slavenību cilvēki nosauc visbiežāk?",
+      "1": "Donalds Tramps",
+      "2": "Cristiano Ronaldo",
+      "3": "Jēzus",
+      "4": "Maikls Džeksons",
+      "5": "MrBeast",
+      "6": "Lady Gaga"
+    },
+    {
+      "text": "Kādu valsti cilvēki visvairāk gribētu apmeklēt?",
+      "1": "Portugāle",
+      "2": "Japāna",
+      "3": "Spānija",
+      "4": "Kostarika",
+      "5": "Islande",
+      "6": "Peru"
+    },
+    {
+      "text": "Kādu grāmatas pasauli cilvēki gribētu apmeklēt?",
+      "1": "Harijs Poters",
+      "2": "Eragons",
+      "3": "Nārnija",
+      "4": "Džeralda Darelu grāmatu pasaule",
+      "5": "Mūžīgie svētki",
+      "6": "Alise Brīnumzemē"
+    },
+    {
+      "text": "Kāda ir cilvēku mīļākā Ziemassvētku tradīcija?",
+      "1": "Viktorīna",
+      "2": "Dāvanu pasniegšana",
+      "3": "Lūdziņa / teātra uzvedums",
+      "4": "Ambrozija",
+      "5": "Ēšana / svētku mielasts",
+      "6": "Ģimenes vakariņas"
+    },
+    {
+      "text": "Kādu slaveno aktieri cilvēki nosauc visbiežāk?",
+      "1": "Breds Pits",
+      "2": "Toms Holands",
+      "3": "Andželīna Džolija",
+      "4": "Pjērs Rišārs",
+      "5": "Timotijs Šalamē",
+      "6": "Daniels Kreigs"
+    },
+    {
+      "text": "Kurā filmā cilvēki noteikti negribētu dzīvot?",
+      "1": "Bada spēles / Hunger Games",
+      "2": "Nevienā filmā",
+      "3": "Šausmu filmās",
+      "4": "Avatars",
+      "5": "Doomsday",
+      "6": "Murkšķa diena"
+    },
+    {
+      "text": "Ko cilvēki dara uzreiz pēc pamošanās?",
+      "1": "Skatos telefonā",
+      "2": "Dzeru kafiju",
+      "3": "Vingroju / eju vingrot",
+      "4": "Dzeru ūdeni",
+      "5": "Izvārtos pa gultu",
+      "6": "Pārdomāju dienā darāmo"
+    }
+  ]
 }
